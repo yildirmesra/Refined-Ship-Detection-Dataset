@@ -9,7 +9,7 @@ This repository provides the refined ship detection dataset associated with the 
 **DOI:**  https://doi.org/10.1016/j.asr.2024.10.028
 
 <p align="left">
-  <img src="Article_head.png" width="600">
+  <img src="Article_head.png" width="800">
 
 ---
 
@@ -79,7 +79,7 @@ Annotations are provided in **CSV format** with the following structure:
 
 ## 🔗 Dataset Download
 
-The dataset is accessible upon request. Use the link below to download the Refined Ship Dataset.
+The dataset is accessible upon request. Please request access via the following link:
 
 **Google Drive link:**  
 https://drive.google.com/file/d/1tYbOlJtAuWaVKsIrYprqcQt-ZjN_Tg2r/view?usp=sharing
